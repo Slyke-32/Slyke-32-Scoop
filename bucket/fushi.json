@@ -1,12 +1,12 @@
 {
-    "version": "3.3.0",
+    "version": "3.4.2",
     "description": "Immersion language-learning suite with EPUB reader, video subtitle lookup, audiobook sync, and one-tap Anki mining",
     "homepage": "https://github.com/hajisensai/Fushi",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hajisensai/Fushi/releases/download/v3.3.0/fushi-3.3.0-windows-setup.exe",
-            "hash": "7fcf9d90c5845038d26c99145fcab6f6d4e306829365ac8dedab225ad32188ee"
+            "url": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-windows-setup.exe",
+            "hash": "e9bc5f63b4f11ee0253eff1724949574dc2398e42f2307fbd3acfb0ccbde4680"
         }
     },
     "innosetup": true,
