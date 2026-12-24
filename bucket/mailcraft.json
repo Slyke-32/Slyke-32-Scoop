@@ -1,0 +1,31 @@
+{
+    "version": "0.18.0",
+    "description": "An open-source mail, calendar, contacts and tasks program, written from scratch in Rust.",
+    "homepage": "https://mailcraft.work",
+    "license": "Apache-2.0|MIT",
+    "url": "https://github.com/UCSLabs/mailcraft/releases/download/v0.18.0/mailcraft-0.18.0-windows-x64-portable.zip",
+    "hash": "",
+    "extract_dir": "mailcraft",
+    "bin": [
+        "mailcraft.exe",
+        "mailcraft-cli.exe"
+    ],
+    "shortcuts": [
+        [
+            "mailcraft.exe",
+            "MailCraft"
+        ]
+    ],
+    "persist": "MailCraftData",
+    "checkver": {
+        "github": "https://github.com/UCSLabs/mailcraft"
+    },
+    "autoupdate": {
+        "url": "https://github.com/UCSLabs/mailcraft/releases/download/v$version/mailcraft-$version-windows-x64-portable.zip",
+        "hash": {
+            "url": "https://github.com/UCSLabs/mailcraft/releases/download/v$version/SHA256SUMS.txt",
+            "find": "([a-fA-F0-9]{64})\\s+mailcraft-$version-windows-x64-portable\\.zip"
+        },
+        "extract_dir": "mailcraft-$version-windows-x64-portable"
+    }
+}
