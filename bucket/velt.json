@@ -1,0 +1,35 @@
+{
+    "homepage": "https://github.com/XingLingQAQ/Velt",
+    "description": "基于 Rust 与 Direct2D 构建的轻量级 Windows 原生任务管理器。",
+    "version": "0.4.1",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.4.1/velt-v0.4.1-x64-plus.exe",
+            "hash": "e176bc05c726db10b19f274dc70673c8608d1c6a47216fdc109a48f8bce98675"
+        },
+        "arm64": {
+            "url": "https://github.com/XingLingQAQ/Velt/releases/download/v0.4.1/velt-v0.4.1-arm64-plus.exe",
+            "hash": "3831d1b9c32207f6a332247eb539928bc1db9e9306eca1207e4a90d70b9d56e8"
+        }
+    },
+    "pre_install": "Get-ChildItem \"$dir\\velt-v$version-*.exe\" | Rename-Item -NewName 'Velt.exe'",
+    "bin": "Velt.exe",
+    "shortcuts": [
+        [
+            "Velt.exe",
+            "Velt"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/XingLingQAQ/Velt/releases/download/v$version/velt-v$version-plus-x64.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/XingLingQAQ/Velt/releases/download/v$version/velt-v$version-plus-arm64.exe"
+            }
+        }
+    }
+}
